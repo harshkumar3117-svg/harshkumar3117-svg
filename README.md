@@ -63,7 +63,7 @@
 ## 🔗 Connect With Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/harshkumar" target="_blank">
+  <a href="https://www.linkedin.com/in/harsh-kumar-861423381/" target="_blank">
     <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="32" height="32" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
